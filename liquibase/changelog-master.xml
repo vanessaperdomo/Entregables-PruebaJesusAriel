@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.27.xsd">
+
+    <!-- 1. Schemas -->
+    <include file="changelogs/schemas/changelog.xml" relativeToChangelogFile="true"/>
+
+    <!-- 2. DDL - Tablas por dominio (orden respeta dependencias FK) -->
+    <include file="changelogs/geography/changelog.xml"   relativeToChangelogFile="true"/>
+    <include file="changelogs/identity/changelog.xml"    relativeToChangelogFile="true"/>
+    <include file="changelogs/security/changelog.xml"    relativeToChangelogFile="true"/>
+    <include file="changelogs/loyalty/changelog.xml"     relativeToChangelogFile="true"/>
+    <include file="changelogs/airports/changelog.xml"    relativeToChangelogFile="true"/>
+    <include file="changelogs/aircraft/changelog.xml"    relativeToChangelogFile="true"/>
+    <include file="changelogs/flight/changelog.xml"      relativeToChangelogFile="true"/>
+    <include file="changelogs/commercial/changelog.xml"  relativeToChangelogFile="true"/>
+    <include file="changelogs/boarding/changelog.xml"    relativeToChangelogFile="true"/>
+    <include file="changelogs/payment/changelog.xml"     relativeToChangelogFile="true"/>
+    <include file="changelogs/billing/changelog.xml"     relativeToChangelogFile="true"/>
+
+</databaseChangeLog>

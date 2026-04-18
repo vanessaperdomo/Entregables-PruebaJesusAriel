@@ -1,43 +1,57 @@
-# Backlog Técnico para Estabilización
+# Backlog Técnico — Estabilización airline_db
 
-**Tablero Trello - Backlog pgcrypto:**
-https://trello.com/invite/b/69de5fc9ecb3d6aa6f63bf32/ATTI27600e69725331a5d01eb9f16ebc91b1ACE25598/backlog-pgcrypto
-
----
-
-## Objetivo
-
-Organizar y dar seguimiento al proceso de estabilización de la base de datos PostgreSQL con enfoque en seguridad, integridad y rendimiento usando pgcrypto.
+**Proyecto:** Sistema de Gestión Aerolínea — PostgreSQL + Liquibase  
+**Aprendiz:** Laura Vanessa Perez Perdomo | Ficha: 3145555  
+**Tablero Trello:** https://trello.com/invite/b/69de5fc9ecb3d6aa6f63bf32/ATTI27600e69725331a5d01eb9f16ebc91b1ACE25598/backlog-pgcrypto
 
 ---
 
-## Estructura del Backlog
+## Historias de Usuario Esenciales
 
-El tablero Trello contiene **33 tareas priorizadas** distribuidas en **7 EPICs**:
+| ID | Historia de Usuario | Prioridad | Estado |
+|----|---------------------|-----------|--------|
+| HU-001 | Identificar y documentar los dominios funcionales del modelo existente | Alta | ✅ Done |
+| HU-002 | Organizar la estructura base del repositorio y definir ramas develop, qa y main | Alta | ✅ Done |
+| HU-003 | Contenerizar PostgreSQL para levantar la base de datos en entorno local | Crítica | ✅ Done |
+| HU-004 | Contenerizar Liquibase e integrarlo al proyecto | Crítica | ✅ Done |
+| HU-005 | Separar el DDL en changelogs organizados por dominio funcional | Alta | ✅ Done |
+| HU-006 | Diseñar e implementar estrategia de roles y permisos diferenciados | Alta | ✅ Done |
+| HU-007 | Construir plan de datos de prueba con orden de carga por dependencias | Alta | ✅ Done |
+| HU-008 | Documentar seguimiento técnico y decisiones arquitectónicas (ADR) | Media | ✅ Done |
+
+---
+
+## EPICs y Tareas del Tablero Trello
+
+El tablero contiene **33 tareas** distribuidas en **7 EPICs**:
 
 | EPIC | Descripción | Prioridad |
 |------|-------------|-----------|
-| 🔐 **Auditoría** | Trazabilidad y registro de operaciones | Alto |
-| 🛡️ **Seguridad** | Cifrado, autenticación y autorización | Crítico |
-| ✓ **Integridad** | Validaciones y consistencia de datos | Alto |
-| ⚡ **Performance** | Optimización e índices | Medio |
-| 💾 **Backups** | Estrategia de respaldo y recuperación | Crítico |
-| 📚 **Documentación** | Guías técnicas y procedimientos | Medio |
-| 🧪 **Testing** | Validación y pruebas de funcionalidad | Alta |
+| 🛡️ **Seguridad** | Cifrado con pgcrypto, autenticación y autorización por roles | Crítica |
+| 💾 **Backups** | Estrategia de respaldo y plan de recuperación | Crítica |
+| 🔐 **Auditoría** | Trazabilidad de operaciones, registro de cambios | Alta |
+| ✅ **Integridad** | Validaciones, constraints y consistencia de datos | Alta |
+| 🧪 **Testing** | Pruebas unitarias y validación funcional del modelo | Alta |
+| ⚡ **Performance** | Índices y optimización de consultas | Media |
+| 📚 **Documentación** | Guías técnicas, ADR y procedimientos | Media |
 
 ---
 
-## Seguimiento
+## Columnas del Tablero
 
-**Listas del Tablero:**
-- **Backlog / HU** - Historias de usuario priorizadas
-- **To do / Por hacer** - Tareas listas para iniciar
-- **In progress / En ejecución** - Trabajo activo
-- **QA / Testing** - Validación de funcionalidades
-- **Done / Terminado** - Tareas completadas
+| Columna | Descripción |
+|---------|-------------|
+| Backlog / HU | Tareas e historias pendientes de planificar |
+| To do | Tareas listas para iniciar en el sprint |
+| In progress | Trabajo activo en ejecución |
+| QA / Testing | Validación de la tarea antes de cerrar |
+| Done | Tareas completadas y verificadas |
 
-**Campos de Control:**
-- 🔴 Prioridad: Crítica | Alta | Media
-- ⏱️ Esfuerzo estimado (horas)
-- 📅 Fecha límite (sprints)
-- 🔗 Dependencias entre tareas
+---
+
+## Criterios de Control
+
+- **Prioridad:** Crítica / Alta / Media
+- **Esfuerzo estimado** en horas por tarea
+- **Dependencias** indicadas entre tarjetas relacionadas
+- **Fecha límite** asignada por sprint

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.27.xsd">
+
+    <changeSet id="sch-001-create-base-schemas" author="airline_dev" labels="ddl,schemas">
+        <comment>Creates reference data and geography schemas.</comment>
+        <sqlFile path="001_create_schemas.sql" relativeToChangelogFile="true" stripComments="false"/>
+    </changeSet>
+
+    <changeSet id="sch-002-create-operational-schemas" author="airline_dev" labels="ddl,schemas">
+        <comment>Creates airline operations schemas.</comment>
+        <sqlFile path="002_create_schemas.sql" relativeToChangelogFile="true" stripComments="false"/>
+    </changeSet>
+
+    <changeSet id="sch-003-create-commercial-schemas" author="airline_dev" labels="ddl,schemas">
+        <comment>Creates commercial, payment and audit schemas.</comment>
+        <sqlFile path="003_create_schemas.sql" relativeToChangelogFile="true" stripComments="false"/>
+    </changeSet>
+
+</databaseChangeLog>
